@@ -2618,5 +2618,15 @@
     "gold_24kt": 455.75,
     "silver_rate": 7.8,
     "platinum_rate": 184
+  },
+  {
+    "fetched_at": "2026-12-10T20:46:19.928Z",
+    "rate_time": "2026-12-11 00:05:05",
+    "gold_14kt": 264.5,
+    "gold_18kt": 339,
+    "gold_22kt": 412.5,
+    "gold_24kt": 445.5,
+    "silver_rate": 7.6,
+    "platinum_rate": 177.9
   }
 ]
